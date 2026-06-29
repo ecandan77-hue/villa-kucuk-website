@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
-import { MotionProvider } from "@/components/motion/MotionProvider";
 import "./globals.css";
 
 const inter = Inter({
@@ -16,9 +15,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Villa Küçük, Kalkan, Turkey",
+  title: "Wealth Projection Calculator",
   description:
-    "A boutique two-bedroom villa above Kalkan's Old Town. Panoramic Mediterranean views, a private pool, and a fifteen-minute walk to the harbour.",
+    "Interactive pension, ISA and mortgage projection from age 49 to 60 across 4%, 8% and 10% growth scenarios.",
 };
 
 export default function RootLayout({
@@ -31,8 +30,8 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${playfair.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans bg-linen text-charcoal">
-        <MotionProvider>{children}</MotionProvider>
+      <body className="min-h-full font-sans bg-linen text-charcoal">
+        {children}
       </body>
     </html>
   );
